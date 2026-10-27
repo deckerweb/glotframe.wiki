@@ -2,7 +2,7 @@
 
 # GlotFrame
 
-**Shape GlotPress. Make it yours.**
+**Shape GlotPress. Do more with ease.**
 
 GlotFrame turns GlotPress into a translation portal with its own identity and a clearer interface.
 

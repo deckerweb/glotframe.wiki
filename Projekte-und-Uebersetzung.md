@@ -22,39 +22,38 @@ Die Sprachübersicht hat ausgerichtete Spalten und den nativen Sprachfilter. Spr
 
 Wähle unter **GlotPress-Oberflächensprache**: WordPress-Sprache übernehmen, Deutsch mit Du oder Deutsch mit Sie. Mitgelieferte offizielle GlotPress-4.1.0-Kataloge decken PHP und JavaScript ab. Die Auswahl betrifft nur GlotPress, weder den WordPress-Admin noch Projektübersetzungen. Unbekannte Texte von Erweiterungen oder anderen GlotPress-Versionen verwenden den nativen Fallback.
 
-![GlotFrame — projects list (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/projects-list-de.png)
+![Stammprojekte in der Listenansicht durchsuchen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/projects-list-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Stammprojekte in der Listenansicht durchsuchen.
 
-![GlotFrame — projects grid (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/projects-grid-de.png)
+![Die Stammprojektübersicht auf Raster umschalten](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/projects-grid-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Die Stammprojektübersicht auf Raster umschalten.
 
-![GlotFrame — subprojects (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/subprojects-de.png)
+![Unterprojekte des aktuellen Projekts finden und öffnen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/subprojects-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Unterprojekte des aktuellen Projekts finden und öffnen.
 
-![GlotFrame — project select (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/project-select-de.png)
+![Bei der Projektbearbeitung die Elternprojektauswahl durchsuchen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/project-select-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Bei der Projektbearbeitung die Elternprojektauswahl durchsuchen.
 
-![GlotFrame — translations (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/translations-de.png)
+![Übersetzungstabelle mit wechselnden Zeilen und getrennten Bedienelementen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/translations-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Übersetzungstabelle mit wechselnden Zeilen und getrennten Bedienelementen.
 
-![GlotFrame — translation editor (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/translation-editor-de.png)
+![Details öffnen und eine Übersetzung bearbeiten](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/translation-editor-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Details öffnen und eine Übersetzung bearbeiten.
 
-![GlotFrame — languages (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/languages-de.png)
+![Die ausgerichtete Sprachübersicht filtern](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/languages-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Die ausgerichtete Sprachübersicht filtern.
 
-![GlotFrame — language projects (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/language-projects-de.png)
+![Übersetzungssätze einer gewählten Sprache vergleichen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/language-projects-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Übersetzungssätze einer gewählten Sprache vergleichen.
 
-![GlotFrame — glossary (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/glossary-de.png)
+![Einheitliche Begriffe nachschlagen und Glossareinträge erstellen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/glossary-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
-
+Einheitliche Begriffe nachschlagen und Glossareinträge erstellen.

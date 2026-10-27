@@ -24,43 +24,42 @@ Acht Farbvorlagen stehen bereit: Weiß, Nachteule · Anthrazit, Nachtblau, Sonni
 
 Erstelle und bearbeite GlotFrame-Layouts mit dem WordPress-Blockeditor. Mit Bricks, Elementor oder anderen Page Buildern erstellte Layout-Inhalte werden nicht unterstützt. Ein vorhandener Builder-Bearbeitungsbutton bedeutet nicht, dass dessen Inhalte in GlotFrame ausgegeben werden können. Das aktive Theme muss keinen Portal-Header oder -Footer bereitstellen.
 
-![GlotFrame — layouts (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/layouts-de.png)
+![Layoutübersicht mit Zuordnungen und Zeilenaktionen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/layouts-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Layoutübersicht mit Zuordnungen und Zeilenaktionen.
 
-![GlotFrame — block editor (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/block-editor-de.png)
+![Header-Inhalte im WordPress-Blockeditor gestalten](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/block-editor-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Header-Inhalte im WordPress-Blockeditor gestalten.
 
-![GlotFrame — content assignments (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/content-assignments-de.png)
+![Veröffentlichte Layouts zuordnen und direkt bearbeiten](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/content-assignments-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Veröffentlichte Layouts zuordnen und direkt bearbeiten.
 
-![GlotFrame — layout settings (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/layout-settings-de.png)
+![Boxed-Breite, Editorbreite und Innenabstände einstellen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/layout-settings-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Boxed-Breite, Editorbreite und Innenabstände einstellen.
 
-![GlotFrame — color presets (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/color-presets-de.png)
+![Aus acht abgestimmten Farbvorlagen wählen](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/color-presets-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Aus acht abgestimmten Farbvorlagen wählen.
 
-![GlotFrame — preset midnight (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-midnight-de.png)
+![Beispiel für den Übersetzungsbereich in Nachtblau](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-midnight-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Beispiel für den Übersetzungsbereich in Nachtblau.
 
-![GlotFrame — preset harbor (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-harbor-de.png)
+![Beispiel für den Übersetzungsbereich in Hafenblau](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-harbor-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Beispiel für den Übersetzungsbereich in Hafenblau.
 
-![GlotFrame — preset bordeaux (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-bordeaux-de.png)
+![Beispiel für den Übersetzungsbereich in mattem Bordeaux](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-bordeaux-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Beispiel für den Übersetzungsbereich in mattem Bordeaux.
 
-![GlotFrame — preset sage (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-sage-de.png)
+![Beispiel für den Übersetzungsbereich in sanftem Salbeigrün](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/preset-sage-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
+Beispiel für den Übersetzungsbereich in sanftem Salbeigrün.
 
-![GlotFrame — mobile projects (DE)](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/mobile-projects-de.png)
+![Projektnavigation auf einem kleinen Bildschirm](https://raw.githubusercontent.com/deckerweb/glotframe/main/docs/images/mobile-projects-de.png)
 
-Beispiel aus einer lokalen Demo-Installation.
-
+Projektnavigation auf einem kleinen Bildschirm.
